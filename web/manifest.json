@@ -1,6 +1,6 @@
 {
-    "name": "school_saas_accountant",
-    "short_name": "school_saas_accountant",
+    "name": "Vidyasetu Accountant",
+    "short_name": "Vidyasetu Accountant",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
