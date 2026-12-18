@@ -77,6 +77,16 @@ class AppDashboardScreen extends ConsumerWidget {
         ModuleTile(title: 'Invoices', subtitle: 'Fee receipts & invoices', icon: Icons.receipt_long_rounded, color: brandColor, onTap: () => onOpenModule(3)),
         ModuleTile(title: 'Financial Reports', subtitle: 'Income & ledger summary', icon: Icons.pie_chart_rounded, color: brandColor, onTap: () => onOpenModule(4)),
         ModuleTile(title: 'Reconciliation', subtitle: 'Fee recovery & dues', icon: Icons.sync_alt_rounded, color: brandColor, onTap: () => onOpenModule(5)),
+        ModuleTile(title: 'Chart of Accounts', subtitle: 'GL accounts & hierarchy', icon: Icons.account_tree_rounded, color: brandColor, onTap: () => onOpenModule(6)),
+        ModuleTile(title: 'Journal Entries', subtitle: 'Debit & credit vouchers', icon: Icons.menu_book_rounded, color: brandColor, onTap: () => onOpenModule(7)),
+        ModuleTile(title: 'Budget Plans', subtitle: 'Department & annual budgets', icon: Icons.savings_rounded, color: brandColor, onTap: () => onOpenModule(8)),
+        ModuleTile(title: 'Cheque Books', subtitle: 'Bank cheque registers', icon: Icons.book_online_rounded, color: brandColor, onTap: () => onOpenModule(9)),
+        ModuleTile(title: 'Cost Centers', subtitle: 'Cost allocation units', icon: Icons.hub_rounded, color: brandColor, onTap: () => onOpenModule(10)),
+        ModuleTile(title: 'Financial Years', subtitle: 'Fiscal year periods', icon: Icons.calendar_month_rounded, color: brandColor, onTap: () => onOpenModule(11)),
+        ModuleTile(title: 'Tax Configs', subtitle: 'GST & tax slabs', icon: Icons.percent_rounded, color: brandColor, onTap: () => onOpenModule(12)),
+        ModuleTile(title: 'Fixed Assets', subtitle: 'Asset register & value', icon: Icons.domain_rounded, color: brandColor, onTap: () => onOpenModule(13)),
+        ModuleTile(title: 'Fee Concessions', subtitle: 'Discounts & waivers', icon: Icons.discount_rounded, color: brandColor, onTap: () => onOpenModule(14)),
+        ModuleTile(title: 'Receipt Series', subtitle: 'Receipt book numbering', icon: Icons.confirmation_number_rounded, color: brandColor, onTap: () => onOpenModule(15)),
       ],
     );
   }
